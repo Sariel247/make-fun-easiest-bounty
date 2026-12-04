@@ -8,6 +8,8 @@ One-word entry for the make.fun bounty "The Easiest Bounty in the World".
 
 Entry for [The Easiest Bounty in the World](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b) on make.fun — main.py prints "serendipity".
 
+The word lives in a `WORD` constant and is printed by `main()`.
+
 Run with:
 
 ```sh
